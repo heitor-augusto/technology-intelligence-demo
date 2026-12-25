@@ -1,0 +1,42 @@
+{
+  "projetos": [
+    {
+      "nome": "Exemplo de aplicativo web",
+      "descricao": "Aplicativo pessoal em Python, acessado pelo celular.",
+      "necessidades": [
+        "ler documentos",
+        "proteger senhas e chaves"
+      ]
+    },
+    {
+      "nome": "Technology-Intelligence",
+      "descricao": "Catálogo alimentado por vídeos e publicações.",
+      "necessidades": [
+        "extrair conteúdo de vídeos",
+        "usar modelos locais"
+      ]
+    }
+  ],
+  "forma_de_trabalho": "Desenvolve com agentes de IA e prefere automatizar tarefas repetitivas.",
+  "ambiente": {
+    "sistema": "Windows 11",
+    "gpu": "16 GB",
+    "modelos_locais": "Ollama local",
+    "assinaturas": [],
+    "preferencias": [
+      "grátis",
+      "local",
+      "código aberto"
+    ]
+  },
+  "categorias": [
+    "Agentes e plataformas",
+    "Engenharia e segurança",
+    "Interface e acessibilidade",
+    "LoL e análise",
+    "Metodologias e arquitetura",
+    "Mídia e transcrição",
+    "Modelos de IA",
+    "Skills e plugins"
+  ]
+}

@@ -1,0 +1,19 @@
+IA
+inteligência artificial
+prompt
+LLM
+API
+token
+assinatura
+notas
+sessões
+issues
+iPhone
+Mac
+Windows
+Swift
+Rust
+Python
+GitHub
+Xcode
+relatório

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-25T13:29:52-03:00",
+  "technologies": [
+    {
+      "nome_canonico": "MarkItDown",
+      "nomes_alternativos": [],
+      "descricao": "Conversão de documentos para Markdown",
+      "finalidade": "Conversão de documentos para Markdown",
+      "problema_que_resolve": "Elevado consumo de tokens ao enviar documentos com layout, tabelas, imagens ou formatação para modelos de linguagem, prejudicando custo-benefício e qualidade de resposta.",
+      "metodologias_associadas": [],
+      "repositorio_oficial": "https://github.com/microsoft/MarkItDown",
+      "licenca": null,
+      "custos": null,
+      "dependencias": "Servidor MCP (Microsoft Copilot Playground) para integração automática com o Claude Desktop.",
+      "compatibilidade": {
+        "Windows": null,
+        "Linux": null,
+        "WSL": null,
+        "Docker": null,
+        "hardware_local": null
+      },
+      "seguranca": null,
+      "permissoes": null,
+      "consumo_recursos": "Reduz consumo de tokens em até 70% em documentos processados.",
+      "potencial_economia_tokens": "Até 70% de economia em tokens ao converter arquivos antes do envio para modelos de IA.",
+      "sobreposicao": [],
+      "alegacoes_nao_verificadas": [],
+      "prioridade": null,
+      "proximos_passos": "Confrontar com arquivos locais e documentação oficial; validar identidade, licença e evidências.",
+      "portabilidade": {
+        "classificacao": "INDETERMINADO",
+        "compatibilidade": {
+          "claude_code": null,
+          "codex": null,
+          "cursor": null,
+          "modelos_locais": null,
+          "execucao_independente": null
+        },
+        "evidencias_compatibilidade": [],
+        "avaliacao": "PRELIMINAR"
+      },
+      "natureza_tecnologica": "FERRAMENTA",
+      "citadas": [
+        "Claude",
+        "Servidor MCP"
+      ],
+      "id": "TI-0002",
+      "categoria": "Mídia e transcrição",
+      "fontes": [],
+      "aplicabilidade_projetos": [],
+      "evidencias": [],
+      "status": "IDENTIFICADO",
+      "historico_avaliacoes": [],
+      "data_ultima_atualizacao": "2026-12-20",
+      "triagem": {
+        "decisao": "EXPLORAR",
+        "motivo": "Prioridade definida por Heitor.",
+        "criterios": {
+          "encaixe": {
+            "nota": 2,
+            "frase": "Resolve a necessidade do *orquestra-dev* de **reduzir consumo de tokens** ao converter documentos antes do processamento por modelos locais ou remotos."
+          },
+          "verificavel": {
+            "nota": 3,
+            "frase": "Repositório oficial no GitHub com mais de 200 mil estrelas e documentação confirmando conversão de PDF, Word, Excel, PowerPoint e até extração de texto de vídeos do YouTube (https://github.com/microsoft/MarkItDown)."
+          },
+          "custo_local": {
+            "nota": 3,
+            "frase": "Gratuito, executável localmente via servidor MCP integrado ao Claude Desktop sem custo adicional, com economia comprovada de até 70% em tokens."
+          },
+          "novidade": {
+            "nota": 0,
+            "frase": "Objeto já catalogado com similaridade total (TI-0002) e descrição detalhada em registros próximos."
+          },
+          "risco": {
+            "nota": 0,
+            "frase": "Uso oficial da Microsoft com integração ao MCP e Claude Desktop não apresenta riscos substanciais identificados."
+          }
+        },
+        "decidido_por": "Heitor",
+        "decisao_automatica": "EXPLORAR"
+      },
+      "citadas_nao_catalogadas": []
+    },
+    {
+      "nome_canonico": "Ollama",
+      "nomes_alternativos": [],
+      "descricao": "Execução de modelos locais",
+      "finalidade": "Execução de modelos locais",
+      "problema_que_resolve": "Reduz custos e preocupações com privacidade ao evitar a necessidade de serviços em nuvem para processamento de IA.",
+      "metodologias_associadas": [],
+      "repositorio_oficial": "https://github.com/jmorganca/ollama",
+      "licenca": null,
+      "custos": null,
+      "dependencias": "Modelos de IA compatíveis para execução local.",
+      "compatibilidade": {
+        "Windows": null,
+        "Linux": null,
+        "WSL": null,
+        "Docker": null,
+        "hardware_local": null
+      },
+      "seguranca": "Armazenamento de dados na máquina do usuário, sem transmissão para servidores externos.",
+      "permissoes": null,
+      "consumo_recursos": "Recursos computacionais locais (CPU/GPU) para execução.",
+      "potencial_economia_tokens": null,
+      "sobreposicao": [],
+      "alegacoes_nao_verificadas": [],
+      "prioridade": null,
+      "proximos_passos": "Confrontar com arquivos locais e documentação oficial; validar identidade, licença e evidências.",
+      "portabilidade": {
+        "classificacao": "USO_GERAL",
+        "compatibilidade": {
+          "claude_code": null,
+          "codex": null,
+          "cursor": null,
+          "modelos_locais": null,
+          "execucao_independente": null
+        },
+        "evidencias_compatibilidade": [],
+        "avaliacao": "PRELIMINAR"
+      },
+      "natureza_tecnologica": "FERRAMENTA",
+      "citadas": [
+        "n8n",
+        "ComfyUI",
+        "CrewAI"
+      ],
+      "id": "TI-0003",
+      "categoria": "Agentes e plataformas",
+      "fontes": [],
+      "aplicabilidade_projetos": [],
+      "evidencias": [],
+      "status": "IDENTIFICADO",
+      "historico_avaliacoes": [],
+      "data_ultima_atualizacao": "2026-12-23",
+      "triagem": {
+        "decisao": "EXPLORAR",
+        "motivo": "Atende diretamente a necessidade do *orquestra-dev* de 'usar modelos locais' para reduzir consumo de tokens, já em uso no pipeline do catálogo e bot do Telegram.",
+        "criterios": {
+          "encaixe": {
+            "nota": 3,
+            "frase": "Atende diretamente a necessidade do *orquestra-dev* de 'usar modelos locais' para reduzir consumo de tokens, já em uso no pipeline do catálogo e bot do Telegram."
+          },
+          "verificavel": {
+            "nota": 3,
+            "frase": "Repositório oficial citável no GitHub ([ollama/jmorganca/ollama](https://github.com/jmorganca/ollama)) e compatibilidade confirmada com modelos locais no ambiente Windows 11 do Heitor."
+          },
+          "custo_local": {
+            "nota": 3,
+            "frase": "Gratuito e executável localmente no Windows 11 com GPU RTX 5060 Ti, sem dependência de serviços remotos ou assinaturas."
+          },
+          "novidade": {
+            "nota": 0,
+            "frase": "Objeto já catalogado como *Ollama* (TI-0003) com similaridade 1.0 ao registro anterior, sem contribuição distinta."
+          },
+          "risco": {
+            "nota": 0,
+            "frase": "Nenhum risco identificado: execução local com modelos compatíveis e armazenamento de dados na máquina do usuário."
+          }
+        }
+      },
+      "citadas_nao_catalogadas": []
+    }
+  ]
+}

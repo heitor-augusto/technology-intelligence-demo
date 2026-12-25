@@ -1,0 +1,121 @@
+{
+  "registros": [
+    {
+      "id": "TI-0001",
+      "nome_canonico": "Superpowers",
+      "nomes_alternativos": [],
+      "categoria": "Skills e plugins",
+      "descricao": "Fluxos estruturados de desenvolvimento e testes",
+      "finalidade": "Fluxos estruturados de desenvolvimento e testes",
+      "problema_que_resolve": null,
+      "metodologias_associadas": [],
+      "fontes": [
+        {
+          "referencia": "Inventário Claude Code / conversas 26–27/11",
+          "tipo": "historico recuperado",
+          "url": null
+        }
+      ],
+      "repositorio_oficial": "https://github.com/obra/superpowers",
+      "licenca": null,
+      "custos": null,
+      "dependencias": null,
+      "compatibilidade": {
+        "Windows": null,
+        "Linux": null,
+        "WSL": null,
+        "Docker": null,
+        "hardware_local": null
+      },
+      "seguranca": null,
+      "permissoes": null,
+      "consumo_recursos": null,
+      "potencial_economia_tokens": null,
+      "sobreposicao": [],
+      "aplicabilidade_projetos": [
+        "ORQUESTRA"
+      ],
+      "alegacoes_nao_verificadas": [],
+      "evidencias": [
+        {
+          "tipo": "relato historico recuperado; artefato original a conferir",
+          "descricao": "Inventario anterior relata teste confirmado; escopo e artefato ainda a conferir."
+        }
+      ],
+      "status": "IDENTIFICADO",
+      "prioridade": null,
+      "historico_avaliacoes": [],
+      "data_identificacao": null,
+      "data_ultima_atualizacao": "2026-11-27",
+      "proximos_passos": "Confrontar com arquivos locais e documentação oficial; validar identidade, licença e evidências.",
+      "portabilidade": {
+        "classificacao": "INDETERMINADO",
+        "compatibilidade": {
+          "claude_code": null,
+          "codex": null,
+          "cursor": null,
+          "modelos_locais": null,
+          "execucao_independente": null
+        },
+        "evidencias_compatibilidade": [],
+        "avaliacao": "PRELIMINAR"
+      },
+      "natureza_tecnologica": null
+    },
+    {
+      "id": "TI-0032",
+      "nome_canonico": "OpenAI Codex",
+      "nomes_alternativos": [],
+      "categoria": "Agentes e plataformas",
+      "descricao": "Agente de desenvolvimento e auditoria",
+      "finalidade": "Agente de desenvolvimento e auditoria",
+      "problema_que_resolve": null,
+      "metodologias_associadas": [],
+      "fontes": [
+        {
+          "referencia": "Histórico de projetos e transcrições",
+          "tipo": "historico recuperado",
+          "url": null
+        }
+      ],
+      "repositorio_oficial": null,
+      "licenca": null,
+      "custos": null,
+      "dependencias": null,
+      "compatibilidade": {
+        "Windows": null,
+        "Linux": null,
+        "WSL": null,
+        "Docker": null,
+        "hardware_local": null
+      },
+      "seguranca": null,
+      "permissoes": null,
+      "consumo_recursos": null,
+      "potencial_economia_tokens": null,
+      "sobreposicao": [],
+      "aplicabilidade_projetos": [],
+      "alegacoes_nao_verificadas": [],
+      "evidencias": [],
+      "status": "IDENTIFICADO",
+      "prioridade": null,
+      "historico_avaliacoes": [],
+      "data_identificacao": null,
+      "data_ultima_atualizacao": "2026-11-27",
+      "proximos_passos": "Confrontar com arquivos locais e documentação oficial; validar identidade, licença e evidências.",
+      "portabilidade": {
+        "classificacao": "INDETERMINADO",
+        "compatibilidade": {
+          "claude_code": null,
+          "codex": null,
+          "cursor": null,
+          "modelos_locais": null,
+          "execucao_independente": null
+        },
+        "evidencias_compatibilidade": [],
+        "avaliacao": "PRELIMINAR"
+      },
+      "natureza_tecnologica": null
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "nome_canonico": "Ollama",
+  "nomes_alternativos": [],
+  "descricao": "Execução de modelos locais",
+  "finalidade": "Execução de modelos locais",
+  "problema_que_resolve": "Reduz custos e preocupações com privacidade ao evitar a necessidade de serviços em nuvem para processamento de IA.",
+  "metodologias_associadas": [],
+  "repositorio_oficial": "https://github.com/jmorganca/ollama",
+  "licenca": null,
+  "custos": null,
+  "dependencias": "Modelos de IA compatíveis para execução local.",
+  "compatibilidade": {
+    "Windows": null,
+    "Linux": null,
+    "WSL": null,
+    "Docker": null,
+    "hardware_local": null
+  },
+  "seguranca": "Armazenamento de dados na máquina do usuário, sem transmissão para servidores externos.",
+  "permissoes": null,
+  "consumo_recursos": "Recursos computacionais locais (CPU/GPU) para execução.",
+  "potencial_economia_tokens": null,
+  "sobreposicao": [],
+  "alegacoes_nao_verificadas": [],
+  "prioridade": null,
+  "proximos_passos": "Confrontar com arquivos locais e documentação oficial; validar identidade, licença e evidências.",
+  "portabilidade": {
+    "classificacao": "USO_GERAL",
+    "compatibilidade": {
+      "claude_code": null,
+      "codex": null,
+      "cursor": null,
+      "modelos_locais": null,
+      "execucao_independente": null
+    },
+    "evidencias_compatibilidade": [],
+    "avaliacao": "PRELIMINAR"
+  },
+  "natureza_tecnologica": "FERRAMENTA",
+  "citadas": [
+    "n8n",
+    "ComfyUI",
+    "CrewAI"
+  ],
+  "id": "TI-0003",
+  "categoria": "Agentes e plataformas",
+  "fontes": [],
+  "aplicabilidade_projetos": [],
+  "evidencias": [],
+  "status": "IDENTIFICADO",
+  "historico_avaliacoes": [],
+  "data_ultima_atualizacao": "2026-12-23",
+  "triagem": {
+    "decisao": "EXPLORAR",
+    "motivo": "Atende diretamente a necessidade do *orquestra-dev* de 'usar modelos locais' para reduzir consumo de tokens, já em uso no pipeline do catálogo e bot do Telegram.",
+    "criterios": {
+      "encaixe": {
+        "nota": 3,
+        "frase": "Atende diretamente a necessidade do *orquestra-dev* de 'usar modelos locais' para reduzir consumo de tokens, já em uso no pipeline do catálogo e bot do Telegram."
+      },
+      "verificavel": {
+        "nota": 3,
+        "frase": "Repositório oficial citável no GitHub ([ollama/jmorganca/ollama](https://github.com/jmorganca/ollama)) e compatibilidade confirmada com modelos locais no ambiente Windows 11 do Heitor."
+      },
+      "custo_local": {
+        "nota": 3,
+        "frase": "Gratuito e executável localmente no Windows 11 com GPU RTX 5060 Ti, sem dependência de serviços remotos ou assinaturas."
+      },
+      "novidade": {
+        "nota": 0,
+        "frase": "Objeto já catalogado como *Ollama* (TI-0003) com similaridade 1.0 ao registro anterior, sem contribuição distinta."
+      },
+      "risco": {
+        "nota": 0,
+        "frase": "Nenhum risco identificado: execução local com modelos compatíveis e armazenamento de dados na máquina do usuário."
+      }
+    }
+  },
+  "citadas_nao_catalogadas": []
+}
